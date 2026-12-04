@@ -1,0 +1,25 @@
+pandoc: 3.8.3
+pkgdown: 2.2.1
+pkgdown_sha: ~
+articles:
+  example_atrial_fibrillation: example_atrial_fibrillation.html
+  example_bcg_vaccine: example_bcg_vaccine.html
+  example_blocker: example_blocker.html
+  example_certolizumab: example_certolizumab.html
+  example_diabetes: example_diabetes.html
+  example_dietary_fat: example_dietary_fat.html
+  example_disconnected_psoriasis: example_disconnected_psoriasis.html
+  example_hta_psoriasis: example_hta_psoriasis.html
+  example_ndmm: example_ndmm.html
+  example_parkinsons: example_parkinsons.html
+  example_plaque_psoriasis: example_plaque_psoriasis.html
+  example_smoking: example_smoking.html
+  example_social_anxiety: example_social_anxiety.html
+  example_statins: example_statins.html
+  example_thrombolytics: example_thrombolytics.html
+  example_transfusion: example_transfusion.html
+  vignette_overview: vignette_overview.html
+last_built: 2026-12-04T03:26Z
+urls:
+  reference: https://dmphillippo.github.io/multinma/reference
+  article: https://dmphillippo.github.io/multinma/articles
